@@ -1,20 +1,34 @@
-# Hosted site templates
+# RoutineVault legal & support site
 
-These pages are ready to host on GitHub Pages, Netlify, Cloudflare Pages or any static host.
+Hosted with GitHub Pages at:
 
-## Before publishing
+- Landing: https://asarudeenvt.github.io/routinevault-legal/
+- Privacy: https://asarudeenvt.github.io/routinevault-legal/privacy.html
+- Terms: https://asarudeenvt.github.io/routinevault-legal/terms.html
+- Support: https://asarudeenvt.github.io/routinevault-legal/support.html
 
-1. Replace:
-   - `[APP STORE URL]` with the final App Store product URL.
-   - `[SUPPORT EMAIL]`, `[PRIVACY EMAIL]` with real addresses.
-   - `[SUPPORT URL]` with the hosted support page URL.
-   - `[DATE]`, `[LEGAL ENTITY / DEVELOPER NAME]`, `[LEGAL ENTITY / ADDRESS]`,
-     `[SUPPORT HOURS / SLA]`.
-2. Have the Privacy Policy and Terms reviewed for your jurisdiction.
-3. Remove the “Template for legal review” notes after review.
-4. Use the hosted Privacy Policy and Support URLs in App Store Connect and the app’s review notes.
-5. Keep `assets/icon.png` and `assets/home.png` alongside the pages, or replace them with final
-   marketing screenshots.
+These are the URLs used in App Store Connect and in the app's review notes.
+
+## Update the site
+
+```bash
+cd docs/site
+# edit the HTML
+git add .
+git commit -m "Update RoutineVault legal pages"
+git push
+```
+
+The live site is deployed from the `main` branch of
+`asarudeenVT/routinevault-legal`. The files in this folder are the source of
+truth; copy them to that repository before pushing.
+
+## Before publishing a change
+
+1. Keep the effective date current.
+2. Do not add medical claims, dosing guidance or unsupported feature claims.
+3. Keep the support email `info@qshoppro.com` monitored.
+4. Re-check the App Store privacy answers if data handling changes.
 
 ## Local preview
 
@@ -26,6 +40,6 @@ python3 -m http.server 8080
 
 ## App Store Connect
 
-- Privacy Policy URL → hosted `privacy.html`
-- Support URL → hosted `support.html`
-- Marketing URL → optional hosted `index.html`
+- Privacy Policy URL → `https://asarudeenvt.github.io/routinevault-legal/privacy.html`
+- Support URL → `https://asarudeenvt.github.io/routinevault-legal/support.html`
+- Marketing URL → `https://asarudeenvt.github.io/routinevault-legal/`
